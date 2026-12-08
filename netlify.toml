@@ -1,0 +1,17 @@
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Send the free netlify.app address and www to the main domain (one address for Google)
+[[redirects]]
+  from = "https://harvestio.netlify.app/*"
+  to = "https://harvestio.co.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.harvestio.co.in/*"
+  to = "https://harvestio.co.in/:splat"
+  status = 301
+  force = true
